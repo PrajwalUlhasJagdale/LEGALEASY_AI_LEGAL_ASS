@@ -1,0 +1,236 @@
+.hero {
+  width: 100vw;
+  background: linear-gradient(90deg, #23234e 64%, #23234e 64%);
+  padding: 56px 0 34px 0;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.hero-content {
+  width: 1200px;
+  display: flex;
+  gap: 0px;
+  align-items: stretch;
+}
+
+.hero-left {
+  flex: 1.5 1 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+  padding: 0 42px;
+}
+
+.hero-left h1 {
+  font-size: 2.7rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.hero-left .highlight {
+  color: #B79347;
+  font-weight: bold;
+}
+
+.hero-desc {
+  margin: 18px 0 10px 0;
+  font-size: 1.18rem;
+  color: #ececec;
+}
+
+.hero-list {
+  margin-bottom: 16px;
+  margin-top: 10px;
+}
+
+.hero-list li {
+  color: #B79347;
+  font-size: 1.06rem;
+  margin-left: 18px;
+  margin-bottom: 3px;
+}
+
+.free-consult-btn {
+  background: #B79347;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 700;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  letter-spacing: 1.1px;
+  display: inline-block;
+  margin-top: 14px;
+  margin-bottom: 24px;
+  box-shadow: 0 3px 8px rgba(30,30,30,0.13);
+  transition: background 0.22s;
+}
+.free-consult-btn:hover {
+  background: #cfab42;
+  color: #23234e;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 12px;
+  margin-bottom: 22px;
+}
+.hero-stats div {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+  font-size: 1.16rem;
+}
+.stat-num {
+  font-weight: bold;
+  font-size: 1.55rem;
+  color: #B79347;
+}
+
+/* HERO RIGHT */
+.hero-right {
+  flex: 1.05 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 300px;
+}
+.hero-image {
+  max-width: 295px;
+  max-height: 330px;
+  border-radius: 12px;
+  background: #23234e;
+  object-fit: cover;
+  /* Use a gray background or your real image. */
+}
+
+/* LEGACY EXCELLENCE */
+.legacy-excellence {
+  max-width: 900px;
+  margin: 60px auto 30px auto;
+  background: #fff;
+  color: #31334a;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px 0 rgba(44,44,45,0.07);
+  padding: 38px 22px 32px 35px;
+  text-align: left;
+}
+.legacy-excellence h2 {
+  font-size: 1.82rem;
+  color: #B79347;
+  margin-bottom: 20px;
+}
+.legacy-excellence ul {
+  list-style-type: disc;
+  padding-left: 22px;
+  margin-bottom: 12px;
+}
+.legacy-excellence li {
+  font-size: 1.11rem;
+  margin-bottom: 7px;
+}
+.read-more-btn {
+  display: inline-block;
+  background: #B79347;
+  color: #fff;
+  border-radius: 21px;
+  font-weight: 700;
+  padding: 9px 28px;
+  margin-top: 15px;
+  font-size: 1.07rem;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(44,44,45,0.04);
+  transition: background 0.18s;
+}
+.read-more-btn:hover {
+  background: #cfab42;
+  color: #23234e;
+}
+
+/* METRICS STRIP */
+.metrics-strip {
+  display: flex;
+  justify-content: center;
+  background: #B79347;
+  color: #fff;
+  padding: 38px 0 34px 0;
+  gap: 14vw;
+  font-size: 1.11rem;
+  font-weight: 600;
+}
+.metrics-block {
+  text-align: center;
+}
+.metrics-block span {
+  font-size: 2.16rem;
+  font-weight: 900;
+  display: block;
+  color: #fff;
+}
+
+/* LEGAL SOLUTIONS */
+.legal-solutions {
+  max-width: 940px;
+  margin: 48px auto 60px auto;
+  text-align: center;
+}
+.legal-solutions h2 {
+  color: #18192b;
+  font-size: 1.65rem;
+  margin-bottom: 21px;
+}
+.solutions-btns {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.solution-btn {
+  background: #fff;
+  color: #31334a;
+  border: 1.4px solid #B79347;
+  border-radius: 9px;
+  padding: 14px 24px;
+  font-size: 1.09rem;
+  font-weight: 700;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+.solution-btn.gold-bg, .solution-btn:hover {
+  background: #B79347;
+  color: #fff;
+  border: 1.4px solid #B79347;
+}
+
+/* Responsive tweaks */
+@media (max-width: 1100px) {
+  .hero-content {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 12px;
+  }
+  .hero-left, .hero-right { padding: 0; }
+  .hero { padding: 38px 0 30px 0; }
+}
+@media (max-width: 900px) {
+  .metrics-strip {
+    gap: 9vw;
+  }
+}
+@media (max-width: 700px) {
+  .hero-content { width: 98vw; }
+  .hero { padding: 30px 0 18px 0; }
+  .metrics-strip {
+    flex-direction: column;
+    align-items: center;
+    padding: 22px 0 18px 0;
+    gap: 13px;
+  }
+  .solutions-btns { flex-direction: column; gap: 12px; }
+}
